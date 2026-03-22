@@ -2,6 +2,10 @@
 
 > A book for human system programmer
 
+> Author: Big Pickle at OpenCode
+
+> CoAuthor: [ccckmit](https://github.com/ccckmit) at [National Quemoy University](https://www.nqu.edu.tw/)
+
 ---
 
 ## Available Languages
@@ -13,16 +17,24 @@
 
 ## Core Code
 
-* c4 -- https://github.com/rswier/c4
-    * 簡易 C 編譯器 （函數，指標，int, char，但不含 struct)
-    * 堆疊式虛擬機
-* mini-riscv-os -- https://github.com/cccriscv/mini-riscv-os
-    * 簡易作業系統，共分五階段自制 
-* xv6 -- https://github.com/mit-pdos/xv6-riscv
-    * UNIXv6 移植到 RISCV 處理器上 (MIT 的課程教學用)
-* cpy0 -- https://github.com/ccc-c/c0computer/tree/main/compiler
-    * 說明 -- https://github.com/ccc-c/c0computer/blob/main/compiler/README.md
-    * ccc (陳鍾誠) 在 c0computer 專案中，自製的編譯器工具鏈
+### Reference Sources
+
+* [c4](https://github.com/rswier/c4) - C compiler in four functions with stack-based VM
+* [mini-riscv-os](https://github.com/cccriscv/mini-riscv-os) - DIY RISC-V OS (10 stages)
+* [xv6-riscv](https://github.com/mit-pdos/xv6-riscv) - MIT teaching UNIX v6 (RISC-V version)
+* [cpy0/c0computer](https://github.com/ccc-c/c0computer) - DIY compiler toolchain by ccc
+* [riscv2os](https://github.com/riscv2os/riscv2os) - RISC-V processor to OS learning project
+
+### Book Example Code
+
+* [_code/c4/](_code/c4/) - c4 compiler source code
+* [_code/c4/hello.c](_code/c4/hello.c) - c4 test example
+* [_code/mini-riscv-os/](_code/mini-riscv-os/) - 10-stage OS
+* [_code/xv6/](_code/xv6/) - xv6-riscv source code
+* [_code/cpy0/](_code/cpy0/) - DIY compiler toolchain
+* [_code/riscv2os/](_code/riscv2os/) - RISC-V learning project
+* [_code/examples/](_code/examples/) - Additional example programs
+
 ---
 
 *Last updated：2026-03-22*
